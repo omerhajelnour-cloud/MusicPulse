@@ -1,0 +1,304 @@
+user,song,artist,genre,date,hour,minutes_played
+Jyothinya,Believer,Imagine Dragons,Rock,2026-11-27,22,2.9
+Sravani,Blinding Lights,The Weeknd,Pop,2026-11-25,22,4.2
+Sravani,Kun Faya Kun,A. R. Rahman,Bollywood,2026-11-05,16,1.6
+Omar,God's Plan,Drake,Hip-Hop,2026-11-07,19,3.9
+Shruthi,Kesariya,Arijit Singh,Bollywood,2026-11-18,16,2.0
+Shruthi,Believer,Imagine Dragons,Rock,2026-11-18,18,2.8
+Jyothinya,Shape of You,Ed Sheeran,Pop,2026-11-28,17,4.0
+Jyothinya,Strangers,Kenya Grace,Electronic,2026-11-28,20,3.1
+Aysha,Kesariya,Arijit Singh,Bollywood,2026-11-01,20,2.2
+Aysha,Naatu Naatu,Rahul Sipligunj,Telugu,2026-11-22,19,3.3
+Jyothinya,Tum Hi Ho,Arijit Singh,Bollywood,2026-11-25,3,2.3
+Omar,Numb,Linkin Park,Rock,2026-11-01,9,1.7
+Omar,Lose Yourself,Eminem,Hip-Hop,2026-11-18,22,3.4
+Omar,Shape of You,Ed Sheeran,Pop,2026-11-26,18,4.4
+Sravani,Levitating,Dua Lipa,Pop,2026-11-22,6,4.1
+Sravani,Levitating,Dua Lipa,Pop,2026-11-11,19,1.9
+Omar,Believer,Imagine Dragons,Rock,2026-11-05,20,
+Sravani,Levitating,Dua Lipa,Pop,2026-11-13,11,3.5
+Omar,Blinding Lights,The Weeknd,Pop,2026-11-18,13,3.3
+Aysha,Lean On,Major Lazer,Electronic,2026-11-17,12,3.2
+Shruthi,Strangers,Kenya Grace,Electronic,2026-11-23,7,4.0
+Omar,Blinding Lights,The Weeknd,Pop,2026-11-16,22,2.8
+Shruthi,Tum Hi Ho,Arijit Singh,Bollywood,2026-11-25,14,3.3
+Sravani,Butta Bomma,Armaan Malik,Telugu,2026-11-09,8,3.6
+Sravani,Lose Yourself,Eminem,Hip-Hop,2026-11-02,23,1.7
+Shruthi,Tum Hi Ho,Arijit Singh,Bollywood,2026-11-10,22,3.3
+Omar,Numb,Linkin Park,Rock,2026-11-03,16,2.5
+Omar,Bohemian Rhapsody,Queen,Rock,2026-11-20,3,3.8
+Aysha,Numb,Linkin Park,Rock,2026-11-24,11,2.9
+Omar,Blinding Lights,The Weeknd,Pop,2026-11-01,14,3.9
+Shruthi,Lose Yourself,Eminem,Hip-Hop,2026-11-04,18,2.2
+Omar,Bohemian Rhapsody,Queen,Rock,2026-11-08,18,3.2
+Omar,Levitating,Dua Lipa,Pop,2026-11-25,8,4.2
+Shruthi,Kun Faya Kun,A. R. Rahman,Bollywood,2026-11-13,19,3.5
+Omar,Lose Yourself,Eminem,Hip-Hop,2026-11-19,18,2.5
+Sravani,God's Plan,Drake,Hip-Hop,2026-11-01,7,4.4
+Omar,Tum Hi Ho,Arijit Singh,Bollywood,2026-11-15,6,2.1
+Jyothinya,Kun Faya Kun,A. R. Rahman,Bollywood,2026-11-08,22,2.7
+Jyothinya,Believer,Imagine Dragons,Rock,2026-11-10,16,3.6
+Omar,Bohemian Rhapsody,Queen,Rock,2026-11-26,20,4.1
+Jyothinya,Bohemian Rhapsody,Queen,Rock,2026-11-23,12,4.0
+Shruthi,Lean On,Major Lazer,Electronic,2026-11-20,13,3.8
+Sravani,Lose Yourself,Eminem,Hip-Hop,2026-11-26,22,3.9
+Shruthi,Shape of You,Ed Sheeran,Pop,2026-11-05,21,3.5
+Aysha,God's Plan,Drake,Hip-Hop,2026-11-19,23,1.8
+Omar,Shape of You,Ed Sheeran,Pop,2026-11-04,22,3.4
+Omar,God's Plan,Drake,Hip-Hop,2026-11-02,22,3.7
+Omar,Numb,Linkin Park,Rock,2026-11-13,16,3.5
+Omar,Lose Yourself,Eminem,Hip-Hop,2026-11-09,2,2.6
+Omar,Blinding Lights,The Weeknd,Pop,2026-11-16,7,2.2
+Shruthi,Levitating,Dua Lipa,Pop,2026-11-11,22,1.7
+Sravani,Blinding Lights,The Weeknd,Pop,2026-11-08,14,2.0
+Sravani,Naatu Naatu,Rahul Sipligunj,Telugu,2026-11-05,9,2.2
+Jyothinya,Numb,Linkin Park,Rock,2026-11-22,23,3.9
+Omar,Lean On,Major Lazer,Electronic,2026-11-28,21,2.6
+Jyothinya,Believer,Imagine Dragons,Rock,2026-11-21,19,2.2
+Aysha,Lose Yourself,Eminem,Hip-Hop,2026-11-20,1,2.1
+Aysha,Levitating,Dua Lipa,Pop,2026-11-14,2,1.8
+Sravani,Shape of You,Ed Sheeran,Pop,2026-11-14,5,3.5
+Omar,God's Plan,Drake,Hip-Hop,2026-11-01,12,1.9
+Sravani,Tum Hi Ho,Arijit Singh,Bollywood,2026-11-19,23,1.7
+Shruthi,Shape of You,Ed Sheeran,Pop,2026-11-15,23,4.4
+Jyothinya,Bohemian Rhapsody,Queen,Rock,2026-11-16,20,3.9
+Aysha,Levitating,Dua Lipa,Pop,2026-11-21,4,1.7
+Omar,Levitating,Dua Lipa,Pop,2026-11-23,13,4.4
+Omar,Lose Yourself,Eminem,Hip-Hop,2026-11-26,17,2.4
+Aysha,Tum Hi Ho,Arijit Singh,Bollywood,2026-11-03,23,3.1
+Sravani,Bohemian Rhapsody,Queen,Rock,2026-11-25,23,1.5
+Sravani,Naatu Naatu,Rahul Sipligunj,Telugu,2026-11-24,23,3.2
+Aysha,Butta Bomma,Armaan Malik,Telugu,2026-11-20,12,1.6
+Shruthi,Kun Faya Kun,A. R. Rahman,Bollywood,2026-11-07,6,3.7
+Sravani,Levitating,Dua Lipa,Pop,2026-11-14,21,4.1
+Omar,Bohemian Rhapsody,Queen,Rock,2026-11-10,10,2.7
+Aysha,Butta Bomma,Armaan Malik,Telugu,2026-11-25,20,2.1
+Shruthi,Strangers,Kenya Grace,Electronic,2026-11-02,21,4.3
+Aysha,Bohemian Rhapsody,Queen,Rock,2026-11-16,17,4.1
+Shruthi,Blinding Lights,The Weeknd,Pop,2026-11-27,16,4.2
+Shruthi,Shape of You,Ed Sheeran,Pop,2026-11-24,17,3.7
+Aysha,God's Plan,Drake,Hip-Hop,2026-11-26,21,2.4
+Sravani,Blinding Lights,The Weeknd,Pop,2026-11-19,17,4.3
+Sravani,Naatu Naatu,Rahul Sipligunj,Telugu,2026-11-05,18,4.0
+Sravani,Levitating,Dua Lipa,Pop,2026-11-26,13,3.3
+Shruthi,Shape of You,Ed Sheeran,Pop,2026-11-08,12,3.0
+Shruthi,Lose Yourself,Eminem,Hip-Hop,2026-11-27,20,2.3
+Aysha,Bohemian Rhapsody,Queen,Rock,2026-11-05,11,3.2
+Aysha,Shape of You,Ed Sheeran,Pop,2026-11-04,8,2.0
+Aysha,Tum Hi Ho,Arijit Singh,Bollywood,2026-11-04,22,2.4
+Jyothinya,Bohemian Rhapsody,Queen,Rock,2026-11-26,18,4.0
+Omar,Kun Faya Kun,A. R. Rahman,Bollywood,2026-11-10,21,2.2
+Jyothinya,Lean On,Major Lazer,Electronic,2026-11-04,18,2.7
+Jyothinya,Tum Hi Ho,Arijit Singh,Bollywood,2026-11-01,6,4.4
+Sravani,Lean On,Major Lazer,Electronic,2026-11-06,20,3.2
+Sravani,Levitating,Dua Lipa,Pop,2026-11-02,22,2.2
+Jyothinya,Bohemian Rhapsody,Queen,Rock,2026-11-08,12,2.3
+Aysha,Kun Faya Kun,A. R. Rahman,Bollywood,2026-11-05,18,1.8
+Shruthi,Kesariya,Arijit Singh,Bollywood,2026-11-15,12,2.2
+Jyothinya,Levitating,Dua Lipa,Pop,2026-11-02,22,3.7
+Omar,God's Plan,Drake,Hip-Hop,2026-11-06,9,3.3
+Sravani,Levitating,Dua Lipa,Pop,2026-11-01,14,1.9
+Jyothinya,Strangers,Kenya Grace,Electronic,2026-11-21,19,3.9
+Aysha,Tum Hi Ho,Arijit Singh,Bollywood,2026-11-04,23,2.6
+Jyothinya,Numb,Linkin Park,Rock,2026-11-09,18,3.0
+Sravani,Shape of You,Ed Sheeran,Pop,2026-11-09,2,3.3
+Aysha,Kun Faya Kun,A. R. Rahman,Bollywood,2026-11-22,19,2.8
+Shruthi,Lean On,Major Lazer,Electronic,2026-11-17,19,4.4
+Shruthi,God's Plan,Drake,Hip-Hop,2026-11-12,21,2.5
+Sravani,Butta Bomma,Armaan Malik,Telugu,2026-11-08,1,2.1
+Jyothinya,Strangers,Kenya Grace,Electronic,2026-11-20,20,3.2
+Aysha,Kun Faya Kun,A. R. Rahman,Bollywood,2026-11-14,17,3.7
+Shruthi,Blinding Lights,The Weeknd,Pop,2026-11-14,7,2.9
+Sravani,Tum Hi Ho,Arijit Singh,Bollywood,2026-11-14,19,3.2
+Aysha,Naatu Naatu,Rahul Sipligunj,Telugu,2026-11-21,6,2.7
+Sravani,Butta Bomma,Armaan Malik,Telugu,2026-11-17,0,4.0
+Shruthi,Kesariya,Arijit Singh,Bollywood,2026-11-08,9,4.4
+Aysha,Butta Bomma,Armaan Malik,Telugu,2026-11-09,23,3.8
+Jyothinya,Strangers,Kenya Grace,Electronic,2026-11-19,19,1.6
+Jyothinya,Numb,Linkin Park,Rock,2026-11-15,13,3.3
+Omar,Levitating,Dua Lipa,Pop,2026-11-14,7,1.6
+Jyothinya,Kesariya,Arijit Singh,Bollywood,2026-11-28,8,3.1
+Jyothinya,Bohemian Rhapsody,Queen,Rock,2026-11-18,21,2.6
+Shruthi,Believer,Imagine Dragons,Rock,2026-11-22,20,2.7
+Shruthi,Blinding Lights,The Weeknd,Pop,2026-11-18,7,1.6
+Shruthi,Kun Faya Kun,A. R. Rahman,Bollywood,2026-11-23,1,4.1
+Omar,Kun Faya Kun,A. R. Rahman,Bollywood,2026-11-12,6,2.2
+Jyothinya,Bohemian Rhapsody,Queen,Rock,2026-11-19,16,3.9
+Shruthi,Kun Faya Kun,A. R. Rahman,Bollywood,2026-11-02,18,4.3
+Omar,Blinding Lights,The Weeknd,Pop,2026-11-09,9,1.9
+Aysha,Kesariya,Arijit Singh,Bollywood,2026-11-01,20,2.2
+Shruthi,Numb,Linkin Park,Rock,2026-11-12,4,3.4
+Aysha,Kun Faya Kun,A. R. Rahman,Bollywood,2026-11-28,0,3.9
+Shruthi,Shape of You,Ed Sheeran,Pop,2026-11-23,11,3.5
+Omar,Shape of You,Ed Sheeran,Pop,2026-11-23,22,1.7
+Omar,Numb,Linkin Park,Rock,2026-11-09,21,2.3
+Jyothinya,Numb,Linkin Park,Rock,2026-11-03,18,3.6
+Sravani,God's Plan,Drake,Hip-Hop,2026-11-24,23,3.7
+Omar,Lose Yourself,Eminem,Hip-Hop,2026-11-09,0,4.1
+Sravani,Butta Bomma,Armaan Malik,Telugu,2026-11-02,6,2.8
+Aysha,Blinding Lights,The Weeknd,Pop,2026-11-11,15,1.7
+Sravani,Bohemian Rhapsody,Queen,Rock,2026-11-21,18,3.7
+Aysha,Kesariya,Arijit Singh,Bollywood,2026-11-18,16,2.8
+Sravani,Kesariya,Arijit Singh,Bollywood,2026-11-15,16,3.5
+Aysha,Kesariya,Arijit Singh,Bollywood,2026-11-27,19,4.2
+Shruthi,Naatu Naatu,Rahul Sipligunj,Telugu,2026-11-23,22,3.2
+Aysha,Kun Faya Kun,A. R. Rahman,Bollywood,2026-11-25,21,2.2
+Sravani,Butta Bomma,Armaan Malik,Telugu,2026-11-14,1,3.7
+Omar,Bohemian Rhapsody,Queen,Rock,2026-11-08,15,2.6
+Shruthi,Shape of You,Ed Sheeran,Pop,2026-11-15,5,2.4
+Omar,Lose Yourself,Eminem,Hip-Hop,2026-11-24,21,3.5
+Shruthi,Kun Faya Kun,A. R. Rahman,Bollywood,2026-11-24,18,3.3
+Sravani,Levitating,Dua Lipa,Pop,2026-11-17,15,4.4
+Aysha,Kesariya,Arijit Singh,Bollywood,2026-11-20,10,2.6
+Aysha,Blinding Lights,The Weeknd,Pop,2026-11-18,11,2.2
+Omar,Bohemian Rhapsody,Queen,Rock,2026-11-04,21,3.6
+Shruthi,Tum Hi Ho,Arijit Singh,Bollywood,2026-11-25,21,3.0
+Shruthi,Numb,Linkin Park,Rock,2026-11-25,17,3.3
+Omar,Shape of You,Ed Sheeran,Pop,2026-11-14,19,4.0
+Jyothinya,Strangers,Kenya Grace,Electronic,2026-11-27,12,1.6
+Sravani,Butta Bomma,Armaan Malik,Telugu,2026-11-23,13,4.5
+Sravani,Shape of You,Ed Sheeran,Pop,2026-11-20,4,4.1
+Aysha,Kesariya,Arijit Singh,Bollywood,2026-11-16,1,4.3
+Aysha,God's Plan,Drake,Hip-Hop,2026-11-03,16,4.1
+Sravani,Shape of You,Ed Sheeran,Pop,2026-11-04,20,2.0
+Aysha,Kun Faya Kun,A. R. Rahman,Bollywood,2026-11-28,6,2.1
+Jyothinya,Lean On,Major Lazer,Electronic,2026-11-28,9,3.6
+Aysha,Kun Faya Kun,A. R. Rahman,Bollywood,2026-11-12,14,3.5
+Shruthi,Blinding Lights,The Weeknd,Pop,2026-11-23,21,2.2
+Sravani,Lose Yourself,Eminem,Hip-Hop,2026-11-13,22,2.1
+Aysha,Blinding Lights,The Weeknd,Pop,2026-11-03,23,4.0
+Aysha,Kun Faya Kun,A. R. Rahman,Bollywood,2026-11-07,20,1.6
+Omar,Blinding Lights,The Weeknd,Pop,2026-11-28,23,4.5
+Shruthi,Kun Faya Kun,A. R. Rahman,Bollywood,2026-11-16,0,2.6
+Jyothinya,Kun Faya Kun,A. R. Rahman,Bollywood,2026-11-20,11,3.1
+Shruthi,Strangers,Kenya Grace,Electronic,2026-11-04,18,4.3
+Shruthi,Blinding Lights,The Weeknd,Pop,2026-11-18,23,3.6
+Omar,Blinding Lights,The Weeknd,Pop,2026-11-20,8,1.9
+Sravani,Shape of You,Ed Sheeran,Pop,2026-11-09,7,2.5
+Aysha,Strangers,Kenya Grace,Electronic,2026-11-22,20,3.5
+,Numb,Linkin Park,Rock,2026-11-06,21,3.5
+Sravani,Naatu Naatu,Rahul Sipligunj,Telugu,2026-11-28,15,3.4
+Aysha,Kesariya,Arijit Singh,Bollywood,2026-11-09,21,2.5
+Shruthi,Blinding Lights,The Weeknd,Pop,2026-11-14,13,2.9
+Jyothinya,Lean On,Major Lazer,Electronic,2026-11-02,19,2.2
+Omar,Bohemian Rhapsody,Queen,Rock,2026-11-08,22,1.8
+Sravani,Butta Bomma,Armaan Malik,Telugu,2026-11-17,13,2.7
+Omar,God's Plan,Drake,Hip-Hop,2026-11-17,7,1.7
+Omar,Blinding Lights,The Weeknd,Pop,2026-11-06,20,4.2
+Shruthi,Numb,Linkin Park,Rock,2026-11-27,20,3.0
+Omar,Tum Hi Ho,Arijit Singh,Bollywood,2026-11-26,7,4.4
+Shruthi,Tum Hi Ho,Arijit Singh,Bollywood,2026-11-15,21,1.8
+Sravani,Shape of You,Ed Sheeran,Pop,2026-11-03,12,3.5
+Jyothinya,Lose Yourself,Eminem,Hip-Hop,2026-11-15,1,1.9
+Aysha,Butta Bomma,Armaan Malik,Telugu,2026-11-19,22,2.4
+Omar,Believer,Imagine Dragons,Rock,2026-11-22,11,4.2
+Aysha,Lose Yourself,Eminem,Hip-Hop,2026-11-10,23,4.1
+Shruthi,Strangers,Kenya Grace,Electronic,2026-11-21,22,2.9
+Jyothinya,Strangers,Kenya Grace,Electronic,2026-11-03,20,4.3
+Jyothinya,Naatu Naatu,Rahul Sipligunj,Telugu,2026-11-28,8,2.7
+Aysha,Believer,Imagine Dragons,Rock,2026-11-22,17,3.1
+Aysha,Butta Bomma,Armaan Malik,Telugu,2026-11-13,12,3.4
+Aysha,Kesariya,Arijit Singh,Bollywood,2026-11-13,22,3.4
+Shruthi,Kun Faya Kun,A. R. Rahman,Bollywood,2026-11-13,15,3.6
+Shruthi,Kun Faya Kun,A. R. Rahman,Bollywood,2026-11-12,11,1.7
+Jyothinya,Bohemian Rhapsody,Queen,Rock,2026-11-04,17,2.4
+Sravani,Believer,Imagine Dragons,Rock,2026-11-01,7,4.3
+Jyothinya,Believer,Imagine Dragons,Rock,2026-11-26,18,2.4
+Jyothinya,Numb,Linkin Park,Rock,2026-11-22,21,3.5
+Sravani,Butta Bomma,Armaan Malik,Telugu,2026-11-15,14,4.0
+Aysha,God's Plan,Drake,Hip-Hop,2026-11-28,19,4.4
+Sravani,Levitating,Dua Lipa,Pop,2026-11-22,11,1.8
+Omar,Lean On,Major Lazer,Electronic,2026-11-17,13,3.0
+Sravani,Believer,Imagine Dragons,Rock,2026-11-10,18,2.1
+Sravani,Levitating,Dua Lipa,Pop,2026-11-28,4,3.8
+Omar,Shape of You,Ed Sheeran,Pop,2026-11-10,13,2.7
+Shruthi,Tum Hi Ho,Arijit Singh,Bollywood,2026-11-28,22,4.0
+Omar,Numb,Linkin Park,Rock,2026-11-26,9,3.5
+Aysha,God's Plan,Drake,Hip-Hop,2026-11-19,16,3.3
+Jyothinya,Bohemian Rhapsody,Queen,Rock,2026-11-20,20,3.4
+Shruthi,Kesariya,Arijit Singh,Bollywood,2026-11-27,23,2.3
+Jyothinya,Strangers,Kenya Grace,Electronic,2026-11-25,10,2.1
+Jyothinya,Bohemian Rhapsody,Queen,Rock,2026-11-10,22,3.2
+Aysha,Kun Faya Kun,A. R. Rahman,Bollywood,2026-11-21,20,2.2
+Sravani,Blinding Lights,The Weeknd,Pop,2026-11-14,0,4.3
+Jyothinya,Naatu Naatu,Rahul Sipligunj,Telugu,2026-11-10,23,3.7
+Shruthi,Bohemian Rhapsody,Queen,Rock,2026-11-27,5,1.6
+Aysha,Butta Bomma,Armaan Malik,Telugu,2026-11-27,21,2.2
+Jyothinya,Strangers,Kenya Grace,Electronic,2026-11-09,21,4.1
+Jyothinya,Lean On,Major Lazer,Electronic,2026-11-05,5,3.8
+Aysha,Bohemian Rhapsody,Queen,Rock,2026-11-04,20,4.2
+Sravani,Shape of You,Ed Sheeran,Pop,2026-11-08,22,4.4
+Sravani,Levitating,Dua Lipa,Pop,2026-11-26,23,1.6
+Omar,Kun Faya Kun,A. R. Rahman,Bollywood,2026-11-16,23,2.4
+Jyothinya,Believer,Imagine Dragons,Rock,2026-11-04,18,3.4
+Omar,Shape of You,Ed Sheeran,Pop,2026-11-08,22,3.7
+Sravani,Shape of You,Ed Sheeran,Pop,2026-11-13,7,3.4
+Omar,Lean On,Major Lazer,Electronic,2026-11-26,18,1.7
+Aysha,Naatu Naatu,Rahul Sipligunj,Telugu,2026-11-04,6,1.8
+Sravani,Levitating,Dua Lipa,Pop,2026-11-09,10,3.6
+Shruthi,Kesariya,Arijit Singh,Bollywood,2026-11-10,11,2.0
+Omar,Tum Hi Ho,Arijit Singh,Bollywood,2026-11-17,13,3.4
+Omar,God's Plan,Drake,Hip-Hop,2026-11-18,16,3.7
+Jyothinya,Lean On,Major Lazer,Electronic,2026-11-21,20,3.8
+Shruthi,Blinding Lights,The Weeknd,Pop,2026-11-19,21,2.5
+Aysha,Naatu Naatu,Rahul Sipligunj,Telugu,2026-11-11,12,2.1
+Omar,God's Plan,Drake,Hip-Hop,2026-11-08,19,3.4
+Shruthi,Believer,Imagine Dragons,Rock,2026-11-01,17,2.5
+Shruthi,Tum Hi Ho,Arijit Singh,Bollywood,2026-11-11,14,2.9
+Shruthi,Blinding Lights,The Weeknd,Pop,2026-11-14,21,1.8
+Omar,Believer,Imagine Dragons,Rock,2026-11-24,20,3.3
+Jyothinya,God's Plan,Drake,Hip-Hop,2026-11-15,6,2.3
+Jyothinya,Lean On,Major Lazer,Electronic,2026-11-27,8,1.7
+Omar,Numb,Linkin Park,Rock,2026-11-21,23,3.6
+Shruthi,Levitating,Dua Lipa,Pop,2026-11-13,12,4.4
+Omar,Lose Yourself,Eminem,Hip-Hop,2026-11-21,21,4.2
+Sravani,Tum Hi Ho,Arijit Singh,Bollywood,2026-11-10,15,4.0
+Jyothinya,Lean On,Major Lazer,Electronic,2026-11-16,14,2.5
+Sravani,Naatu Naatu,Rahul Sipligunj,Telugu,2026-11-08,21,1.9
+Shruthi,Blinding Lights,The Weeknd,Pop,2026-11-13,13,2.9
+Aysha,Butta Bomma,Armaan Malik,Telugu,2026-11-06,15,4.5
+Jyothinya,Numb,Linkin Park,Rock,2026-11-19,19,3.3
+Shruthi,Blinding Lights,The Weeknd,Pop,2026-11-10,20,1.9
+Aysha,Kesariya,Arijit Singh,Bollywood,2026-11-02,19,3.1
+Sravani,Tum Hi Ho,Arijit Singh,Bollywood,2026-11-03,21,3.8
+Omar,Shape of You,Ed Sheeran,Pop,2026-11-15,19,2.9
+Sravani,Kesariya,Arijit Singh,Bollywood,2026-11-09,18,2.3
+Sravani,Kesariya,Arijit Singh,Bollywood,2026-11-13,20,4.2
+Omar,Believer,Imagine Dragons,Rock,2026-11-15,2,2.6
+Aysha,Kesariya,Arijit Singh,Bollywood,2026-11-05,16,2.3
+Jyothinya,Lean On,Major Lazer,Electronic,2026-11-16,6,1.5
+Shruthi,Shape of You,Ed Sheeran,Pop,2026-11-06,20,4.4
+Shruthi,Shape of You,Ed Sheeran,Pop,2026-11-01,19,2.2
+Aysha,Naatu Naatu,Rahul Sipligunj,Telugu,2026-11-20,4,2.6
+Jyothinya,Believer,Imagine Dragons,Rock,2026-11-18,0,2.7
+Jyothinya,Bohemian Rhapsody,Queen,Rock,2026-11-16,16,2.1
+Jyothinya,Believer,Imagine Dragons,Rock,2026-11-25,15,3.0
+Sravani,Blinding Lights,The Weeknd,Pop,2026-11-24,18,3.7
+Shruthi,God's Plan,Drake,Hip-Hop,2026-11-25,11,2.9
+Aysha,Kun Faya Kun,A. R. Rahman,Bollywood,2026-11-06,16,4.4
+Sravani,Believer,Imagine Dragons,Rock,2026-11-19,11,3.3
+Jyothinya,Kesariya,Arijit Singh,Bollywood,2026-11-06,11,3.2
+Aysha,Butta Bomma,Armaan Malik,Telugu,2026-11-07,6,3.5
+Jyothinya,Believer,Imagine Dragons,Rock,2026-11-20,18,4.1
+Aysha,Naatu Naatu,Rahul Sipligunj,Telugu,2026-11-07,18,3.7
+Aysha,Tum Hi Ho,Arijit Singh,Bollywood,2026-11-04,11,1.7
+Aysha,Blinding Lights,The Weeknd,Pop,2026-11-11,5,2.2
+Aysha,Bohemian Rhapsody,Queen,Rock,2026-11-25,23,4.3
+Omar,Blinding Lights,The Weeknd,Pop,2026-11-26,4,2.6
+Sravani,Levitating,Dua Lipa,Pop,2026-11-07,20,2.1
+Jyothinya,Believer,Imagine Dragons,Rock,2026-11-14,16,3.3
+Shruthi,Shape of You,Ed Sheeran,Pop,2026-11-13,20,3.6
+Omar,Bohemian Rhapsody,Queen,Rock,2026-11-12,18,1.8
+Jyothinya,Believer,Imagine Dragons,Rock,2026-11-27,8,4.3
+Shruthi,Levitating,Dua Lipa,Pop,2026-11-26,23,3.8
+Aysha,Butta Bomma,Armaan Malik,Telugu,2026-11-19,17,3.9
+Jyothinya,Shape of You,Ed Sheeran,Pop,2026-11-17,14,3.8
+Jyothinya,Strangers,Kenya Grace,Electronic,2026-11-16,18,2.8
+Jyothinya,Bohemian Rhapsody,Queen,Rock,2026-11-04,22,2.8
+Shruthi,Levitating,Dua Lipa,Pop,2026-11-08,7,2.1
+Jyothinya,Lean On,Major Lazer,Electronic,2026-11-22,22,2.9
+Sravani,Blinding Lights,The Weeknd,Pop,2026-11-16,19,3.8
+Jyothinya,Believer,Imagine Dragons,Rock,2026-11-02,7,4.4
+Jyothinya,Lean On,Major Lazer,Electronic,2026-11-08,16,1.9
+Sravani,Levitating,Dua Lipa,Pop,2026-11-07,16,3.2
+Omar,Lose Yourself,Eminem,Hip-Hop,2026-11-01,3,2.5
