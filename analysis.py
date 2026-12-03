@@ -1,89 +1,70 @@
-"""MusicPulse - analysis functions (pandas) used by main.py and dashboard.py."""
-from pathlib import Path
+"""Data analysis and calculations with NumPy and Pandas (Member 3)."""
+from __future__ import annotations
 
+import numpy as np
 import pandas as pd
 
-BASE = Path(__file__).parent
-DATA_FILE = BASE / "data" / "listening_history.csv"
-EXTERNAL_FILE = BASE / "data" / "external_genre_popularity.csv"
+from .models import Listen
 
 
-def load_data(path=DATA_FILE):
-    """Step 1: read the raw CSV file."""
-    return pd.read_csv(path)
+def to_dataframe(listens: list[Listen]) -> pd.DataFrame:
+    """Turn Listen objects into a DataFrame with helper columns."""
+    df = pd.DataFrame([x.to_dict() for x in listens])
+    if df.empty:
+        return df
+    df["played_at"] = pd.to_datetime(df["played_at"])
+    df["minutes"] = df["duration_sec"] / 60
+    df["date"] = df["played_at"].dt.date
+    df["hour"] = df["played_at"].dt.hour
+    df["weekday"] = df["played_at"].dt.day_name()
+    return df
 
 
-def clean_data(df):
-    """Step 2: prepare the data (remove duplicates, empty values, fix types)."""
-    df = df.copy()
-    df = df.drop_duplicates()
-    df["user"] = df["user"].replace("", pd.NA)
-    df = df.dropna(subset=["user", "song", "minutes_played"])
-    df["minutes_played"] = df["minutes_played"].astype(float)
-    df["hour"] = df["hour"].astype(int)
-    df["date"] = pd.to_datetime(df["date"])
-    return df.reset_index(drop=True)
+def top_artists(df: pd.DataFrame, n: int = 5) -> pd.DataFrame:
+    """Top n artists by play count, with total listening hours."""
+    g = df.groupby("artist").agg(plays=("track", "count"), hours=("minutes", lambda s: s.sum() / 60))
+    return g.sort_values(["plays", "hours"], ascending=False).head(n).round(2)
 
 
-def top_songs(df, n=5):
-    """Most played songs."""
-    return df.groupby(["song", "artist"]).size().sort_values(ascending=False).head(n)
+def top_tracks(df: pd.DataFrame, n: int = 5) -> pd.DataFrame:
+    g = df.groupby(["track", "artist"]).size().rename("plays").reset_index()
+    return g.sort_values("plays", ascending=False).head(n).reset_index(drop=True)
 
 
-def top_artists(df, n=5):
-    return df["artist"].value_counts().head(n)
+def genre_share(df: pd.DataFrame) -> pd.Series:
+    """Percentage of listening time per genre."""
+    minutes = df.groupby("genre")["minutes"].sum()
+    return (minutes / minutes.sum() * 100).sort_values(ascending=False).round(1)
 
 
-def genre_share(df):
-    """Share (%) of plays per genre."""
-    return (df["genre"].value_counts(normalize=True) * 100).round(1)
+def hours_per_day(df: pd.DataFrame) -> pd.Series:
+    """Total listening hours for each calendar day (missing days filled with 0)."""
+    daily = df.groupby("date")["minutes"].sum() / 60
+    daily.index = pd.to_datetime(daily.index)
+    full = pd.date_range(daily.index.min(), daily.index.max(), freq="D")
+    return daily.reindex(full, fill_value=0).round(2)
 
 
-def minutes_per_user(df):
-    return df.groupby("user")["minutes_played"].sum().round(1).sort_values(ascending=False)
+def peak_hour(df: pd.DataFrame) -> int:
+    """Hour of the day (0-23) with the most plays."""
+    return int(df["hour"].value_counts().idxmax())
 
 
-def plays_by_hour(df):
-    return df.groupby("hour").size().reindex(range(24), fill_value=0)
+def moving_average(series: pd.Series, window: int = 7) -> pd.Series:
+    return series.rolling(window=window, min_periods=1).mean().round(2)
 
 
-def time_of_day(df):
-    """Group hours into Night / Morning / Afternoon / Evening."""
-    bins = [-1, 5, 11, 17, 23]
-    labels = ["Night", "Morning", "Afternoon", "Evening"]
-    return pd.cut(df["hour"], bins=bins, labels=labels).value_counts().reindex(labels)
-
-
-def compare_with_external(df, external_path=EXTERNAL_FILE):
-    """Compare our genre share with the external (global) genre share."""
-    ext = pd.read_csv(external_path).set_index("genre")["global_share_percent"]
-    ours = genre_share(df).rename("our_share_percent")
-    out = pd.concat([ours, ext], axis=1).fillna(0)
-    out["difference"] = (out["our_share_percent"] - out["global_share_percent"]).round(1)
-    return out.sort_values("difference", ascending=False)
-
-
-def summary(df):
+def summary(df: pd.DataFrame) -> dict:
+    """Key numbers using NumPy for the statistics."""
+    mins = df["minutes"].to_numpy()
+    daily = hours_per_day(df).to_numpy()
     return {
-        "Total users": df["user"].nunique(),
-        "Total plays": len(df),
-        "Total minutes": round(df["minutes_played"].sum(), 1),
-        "Unique songs": df["song"].nunique(),
-        "Top genre": genre_share(df).idxmax(),
-        "Top song": top_songs(df, 1).index[0][0],
+        "total_plays": int(len(df)),
+        "total_hours": round(float(mins.sum() / 60), 2),
+        "unique_artists": int(df["artist"].nunique()),
+        "unique_tracks": int(df["track"].nunique()),
+        "avg_track_minutes": round(float(np.mean(mins)), 2),
+        "median_track_minutes": round(float(np.median(mins)), 2),
+        "avg_hours_per_day": round(float(np.mean(daily)), 2),
+        "peak_hour": peak_hour(df),
     }
-
-
-def main_findings(df):
-    """Auto-generated sentences for the 'main findings' slide."""
-    comp = compare_with_external(df)
-    peak_hour = int(plays_by_hour(df).idxmax())
-    return [
-        f"Most played song: {top_songs(df, 1).index[0][0]}.",
-        f"Most popular genre: {genre_share(df).idxmax()} ({genre_share(df).max()}% of plays).",
-        f"Most active user: {minutes_per_user(df).idxmax()} ({minutes_per_user(df).max()} minutes).",
-        f"Peak listening hour: {peak_hour}:00.",
-        f"Compared with global data, our group listens MORE to {comp.index[0]} "
-        f"(+{comp['difference'].iloc[0]} points) and LESS to {comp.index[-1]} "
-        f"({comp['difference'].iloc[-1]} points).",
-    ]

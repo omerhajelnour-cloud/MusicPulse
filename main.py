@@ -1,85 +1,60 @@
-"""MusicPulse - Personal Music Listening Analytics (console program).
+"""Run MusicPulse: python -m src.main"""
+from __future__ import annotations
 
-Option 1: enter listening data by hand (original program).
-Option 2: run the full analytics report on the CSV dataset and save charts.
-"""
-import analysis as an
-import charts
+import argparse
+import sys
+from pathlib import Path
 
-
-def manual_entry():
-    print("==============================")
-    print("     MUSIC LISTENING ANALYTICS")
-    print("==============================")
-
-    NoOfUsers = int(input("Enter the number of users: "))
-    Music_List = []
-    Total_songs = 0
-
-    for i in range(NoOfUsers):
-        print("\n========== USER", i + 1, "==========")
-        User_name = input("Enter user name: ")
-        NoOfSongs = int(input("Enter the number of songs: "))
-        User_songs = []
-
-        print("\nEnter song details:")
-        for song in range(NoOfSongs):
-            Song_name = input("Enter song name: ")
-            User_songs.append(Song_name)
-            Total_songs += 1
-
-        Music_List.append([User_name, User_songs])
-
-    print("\n========== MUSIC RECORDS ==========")
-    for music in Music_List:
-        print("\nUser Name:", music[0])
-        print("Listening History:")
-        for song in music[1]:
-            print("-", song)
-        print("Total Songs Played:", len(music[1]))
-        print("-----------------------------")
-
-    print("\n========== MUSIC SUMMARY ==========")
-    print("Total Users:", len(Music_List))
-    print("Total Songs Played:", Total_songs)
-    print("\nMusic analytics completed successfully!")
+from . import analysis, charts, external, loader
 
 
-def full_report():
-    raw = an.load_data()
-    df = an.clean_data(raw)
-    print(f"\nRows before cleaning: {len(raw)} | after cleaning: {len(df)}")
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description="MusicPulse - personal music listening analytics")
+    parser.add_argument("--data", default="data/listening_history.json", help="path to .json or .csv file")
+    parser.add_argument("--out", default="charts", help="folder for chart images")
+    parser.add_argument("--api", action="store_true", help="fetch album/year from the online API")
+    args = parser.parse_args(argv)
 
-    print("\n===== SUMMARY =====")
-    for k, v in an.summary(df).items():
-        print(f"{k}: {v}")
+    try:
+        listens, errors = loader.load_history(args.data)
+    except (FileNotFoundError, ValueError) as exc:
+        print(f"Error: {exc}")
+        return 1
 
-    print("\n===== TOP 5 SONGS =====")
-    print(an.top_songs(df).to_string())
+    if errors:
+        print(f"Skipped {len(errors)} invalid record(s):")
+        for e in errors[:5]:
+            print("  -", e)
+    if not listens:
+        print("No valid records found.")
+        return 1
 
-    print("\n===== GENRE SHARE (%) =====")
-    print(an.genre_share(df).to_string())
+    df = analysis.to_dataframe(listens)
+    s = analysis.summary(df)
 
-    print("\n===== MINUTES PER USER =====")
-    print(an.minutes_per_user(df).to_string())
+    print("\n=== MusicPulse Summary ===")
+    for key, value in s.items():
+        print(f"{key.replace('_', ' ').title():<24} {value}")
 
-    print("\n===== COMPARISON WITH EXTERNAL DATA =====")
-    print(an.compare_with_external(df).to_string())
+    print("\nTop artists:\n", analysis.top_artists(df))
+    print("\nTop tracks:\n", analysis.top_tracks(df))
+    print("\nGenre share (%):\n", analysis.genre_share(df))
 
-    print("\n===== MAIN FINDINGS =====")
-    for line in an.main_findings(df):
-        print("-", line)
+    df = external.enrich(df, use_api=args.api)
+    source = df["album"].notna().sum()
+    print(f"\nMetadata attached to {source} of {len(df)} plays "
+          f"({'API with fallback' if args.api else 'offline fallback'}).")
 
-    files = charts.save_all(df)
-    print("\nCharts saved in the charts/ folder:", ", ".join(files))
-    print("Run the dashboard with:  streamlit run dashboard.py")
+    paths = charts.make_all(df, Path(args.out))
+    print("\nCharts saved:")
+    for p in paths:
+        print("  -", p)
+
+    print("\nInsights:")
+    for line in charts.interpret(df):
+        print("  *", line)
+    return 0
 
 
 if __name__ == "__main__":
-    print("1) Enter data manually")
-    print("2) Full analytics report (CSV dataset)")
-    choice = input("Choose 1 or 2: ").strip()
-    if choice == "1":
-        manual_entry()
-    else:
-        full_report()
+    sys.exit(main())
